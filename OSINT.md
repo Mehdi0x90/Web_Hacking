@@ -57,6 +57,7 @@ A curated list of awesome open source intelligence tools and resources. [Open-so
 * [Snov.io](https://snov.io/email-finder) - Find email addresses on any website
 * [minelead](https://minelead.io/)
 * [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Check if a specific email address was compromised in a global Infostealer malware attack
+* [Dark Radar](https://investigation.darkradar.com/investigate) - Check if a domain, email address or username appears in infostealer logs, with a free API.
 
 
 ## Domain and IP Research
