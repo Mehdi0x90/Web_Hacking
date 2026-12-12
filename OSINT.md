@@ -48,6 +48,7 @@ A curated list of awesome open source intelligence tools and resources. [Open-so
 * [WhatsMyName](https://whatsmyname.app/)
 * [Maigret ](https://github.com/soxoj/maigret) - Collect a dossier on a person by username
 * [Blackbird](https://github.com/p1ngul1n0/blackbird) - Search a username across over 500+ websites
+* [UserSearch](https://usersearch.com/) - Username research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 ## E-mail Search / E-mail Check
 * [DeHashed](https://dehashed.com/) - DeHashed helps prevent ATO with our extensive data set & breach notification solution. Match employee and consumer logins against the world’s largest repository of aggregated publicly available assets leaked from third-party breaches. Secure passwords before criminals can abuse stolen information, and protect your enterprise
